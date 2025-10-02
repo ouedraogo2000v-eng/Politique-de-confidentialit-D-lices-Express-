@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Politique de Confidentialité - Délices Express</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+      max-width: 700px;
+      margin: auto;
+      padding: 20px;
+      background: #f9f9f9;
+      color: #222;
+    }
+    h1 {
+      color: #2a8a43;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Politique de Confidentialité</h1>
+  <p>
+    Nous collectons uniquement les données nécessaires (nom, téléphone, adresse, commandes, paiement) pour traiter et livrer vos repas. 
+    Vos informations sont partagées seulement avec nos partenaires (restaurants, livreurs, prestataires) et ne sont jamais revendues.
+  </p>
+</body>
+</html>
